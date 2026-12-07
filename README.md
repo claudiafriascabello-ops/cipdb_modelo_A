@@ -1,5 +1,12 @@
 # cipdb_modelo_A
 
+# Contenido
+
+<https://github.com/claudiafriascabello-ops/cipdb_modelo_A.git>
+
+
+
+
 Copyright 2026 Claudia Frías Cabello
 
    Licensed under the Apache License, Version 2.0 (the "License");
@@ -14,6 +21,4 @@ Copyright 2026 Claudia Frías Cabello
    See the License for the specific language governing permissions and
    limitations under the License.
 
-# Contenido
 
-<https://github.com/claudiafriascabello-ops/cipdb_modelo_A.git>
