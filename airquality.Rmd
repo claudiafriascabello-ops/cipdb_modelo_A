@@ -1,0 +1,31 @@
+---
+title: "exploracion.Rmd"
+author: "Claudia Frías Cabello"
+date: "`r Sys.Date()`"
+output: 
+  github_document:
+    html_preview: FALSE
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+Análisis preliminar de datos biológicos.
+
+```{r análisis, echo=FALSE, message=FALSE, warning=FALSE}
+
+library(dplyr)
+library(ggplot2)
+
+summary(airquality)
+
+airquality |> 
+  ggplot(aes(x = Month, y = Ozone, fill = Month))+
+  geom_bar(stat = "identity")+
+  labs(title = "ozono y meses", x = "", y = "ppb")
+
+
+
+```
+
